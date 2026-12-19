@@ -1,4 +1,4 @@
-package app.linksheet.patches.samsung
+package app.linksheet.patches
 
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget

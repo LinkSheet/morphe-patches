@@ -1,12 +1,13 @@
 package app.linksheet.patches.samsung
 
+import app.linksheet.patches.Constants
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 
 @Suppress("unused")
-val samsungUnsupportedBrowserBypass = patch(
+val unsupportedBrowserBypass = patch(
     name = "Bypass 'Unsupported browser' error",
     description = "Bypasses the 'Unsupported browser' error that the Samsung-app launched login page shows by spoofing the launching browser to be Chrome",
     default = true
