@@ -6,7 +6,7 @@ import app.morphe.patcher.patch.Compatibility
 
 object Constants {
     val AMAZON = Compatibility(
-        name = "SmartThings",
+        name = "Amazon",
         packageName = "com.amazon.mShop.android.shopping",
         apkFileType = ApkFileType.APKM,
         targets = listOf(
