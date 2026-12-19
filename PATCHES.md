@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **3 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.1-dev.1** (`dev`) · **3 patches** across **3 apps** · back to [README](README.md)
+
+---
+
+## Amazon (com.amazon.mShop.android.shopping)
+
+**Supported versions:** `32.21.0.100`
+
+| Patch | Details |
+|---|---|
+| **Always allow deep-linking** | Open Amazon links, even if the app is not set to handle Amazon links. |
 
 ---
 
@@ -11,16 +21,6 @@
 | Patch | Details |
 |---|---|
 | **Bypass 'Unsupported browser' error** | Bypasses the 'Unsupported browser' error that the Samsung-app launched login page shows by spoofing the launching browser to be Chrome |
-
----
-
-## SmartThings (com.amazon.mShop.android.shopping)
-
-**Supported versions:** `32.21.0.100`
-
-| Patch | Details |
-|---|---|
-| **Always allow deep-linking** | Open Amazon links, even if the app is not set to handle Amazon links. |
 
 ---
 
