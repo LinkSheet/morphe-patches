@@ -5,6 +5,16 @@ import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 
 object Constants {
+    val AMAZON = Compatibility(
+        name = "SmartThings",
+        packageName = "com.amazon.mShop.android.shopping",
+        apkFileType = ApkFileType.APKM,
+        targets = listOf(
+            AppTarget(
+                version = "32.21.0.100"
+            )
+        )
+    )
     val SAMSUNG_SMART_THINGS = Compatibility(
         name = "SmartThings",
         packageName = "com.samsung.android.oneconnect",
