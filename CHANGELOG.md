@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/LinkSheet/morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-19)
+
+### 🐛 Bug Fixes
+
+* Amazon app name ([ad119c2](https://github.com/LinkSheet/morphe-patches/commit/ad119c2db5fcff266998e8ed1d806779ef8d69bf))
+
 ## [1.1.0](https://github.com/LinkSheet/morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-19)
 
 ### ✨ New Features
